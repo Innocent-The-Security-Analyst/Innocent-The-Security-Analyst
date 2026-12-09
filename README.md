@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi, I'm Innocent  👋
 
-<!--
-**Innocent-The-Security-Analyst/Innocent-The-Security-Analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Cybersecurity Analyst | Blue Team
+I'm an aspiring cybersecurity professional from South Africa, currently building my skills in defensive security and Security Operations (SOC).
+My goal is to develop practical cybersecurity skills, understand how security threats work, and learn how to detect, investigate and respond to cyber incidents.
 
-Here are some ideas to get you started:
+### Areas I'm Learning
+-Cybersecurity Fundamentals
+-Network Security
+-Linux and Windows Security
+-Security Information and Event Management (SIEM)
+-Threat Detection and Analysis
+-Incident Response
+-Log Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools I'm Exploring
+-Linux
+-Kali Linux
+-Wireshark
+-Microsoft Sentinel
+-Splunk
+
+### Current Goals
+Build hands-on cybersecurity projects.
+Complete relevant cybersecurity training and certifications.
+Develop a professional cybersecurity portfolio.
+Prepare for SOC Analyst internships and entry-level opportunities.
