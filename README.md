@@ -6,22 +6,35 @@ My goal is to develop practical cybersecurity skills, understand how security th
 
 ### Areas I'm Learning
 -Cybersecurity Fundamentals
+
 -Network Security
+
 -Linux and Windows Security
+
 -Security Information and Event Management (SIEM)
+
 -Threat Detection and Analysis
+
 -Incident Response
+
 -Log Analysis
 
 ### Tools I'm Exploring
 -Linux
+
 -Kali Linux
+
 -Wireshark
+
 -Microsoft Sentinel
+
 -Splunk
 
 ### Current Goals
 Build hands-on cybersecurity projects.
+
 Complete relevant cybersecurity training and certifications.
+
 Develop a professional cybersecurity portfolio.
+
 Prepare for SOC Analyst internships and entry-level opportunities.
